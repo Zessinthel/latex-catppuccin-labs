@@ -1,13 +1,12 @@
-%───────────────────────────────────────────────────────────────────────────────
-% TÍTULOS DE CAPÍTULO Y SECCIÓN CON COLORES CATPPUCCIN
-%───────────────────────────────────────────────────────────────────────────────
 \usepackage{titlesec}
 
-% Capítulo
-\titleformat{\chapter}[display]
-  {\normalfont\Huge\bfseries\color{CtpPink}} % color del número?
-  {\chaptertitlename\ \thechapter}{20pt}{\Huge\color{CtpPink}}
-% Si prefieres otro color, ajusta.
+% Capítulo: formato en línea, sin "Capítulo", solo número y título
+\titleformat{\chapter}
+  {\normalfont\Huge\bfseries\color{CtpPink}}
+  {\thechapter\space}{0pt}{}
+
+% Espaciado: menos espacio antes y después
+\titlespacing*{\chapter}{0pt}{0pt}{20pt}
 
 % Sección
 \titleformat{\section}
@@ -23,3 +22,8 @@
 \titleformat{\subsubsection}
   {\normalfont\normalsize\bfseries\color{CtpGreen}}
   {\thesubsubsection}{1em}{}
+
+% Ajuste de espaciado de secciones (opcional)
+\titlespacing*{\section}{0pt}{3.5ex plus 1ex minus .2ex}{2.3ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\titlespacing*{\subsubsection}{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
